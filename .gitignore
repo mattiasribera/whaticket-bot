@@ -5,3 +5,11 @@ ssl/
 .wwebjs_cache
 .idea
 .gitnexus
+
+# Local AI assistant tooling (kept out of the repository)
+.agents/
+.claude/
+handoff/
+CLAUDE.md
+AGENTS.md
+skills-lock.json
